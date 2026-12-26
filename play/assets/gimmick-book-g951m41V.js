@@ -1,0 +1,1 @@
+import{n as e}from"./gimmick-book-DTGtt5Ho.js";export{e as openGimmickBook};
