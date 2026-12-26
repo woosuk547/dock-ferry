@@ -69,6 +69,8 @@
   }
   /* 폰에선 QR이 쓸모없고, 내 기기 스토어 배지를 앞에 둔다 */
   .store.android .play { order: -1; }
+  /* 한국어 버튼이 넓어 폰에서 두 줄로 밀리지 않게(360 폭까지 한 줄) */
+  @media (max-width: 480px) { .store img { height: 46px; } }
 </style>
 </head>
 <body>
@@ -119,6 +121,10 @@
     document.title = '도크 페리: 보트 잼 색깔 정렬 퍼즐';
     var other = document.getElementById('lang');
     other.href = '?lang=en'; other.lang = 'en'; other.hreflang = 'en'; other.textContent = 'English';
+    [['.ios', 'app-store-badge-ko.svg', 'App Store에서 다운로드'], ['.play', 'google-play-badge-ko.png', 'Google Play에서 다운로드']].forEach(function (b) {
+      var img = document.querySelector('#store ' + b[0] + ' img');
+      img.src = 'press/img/' + b[1]; img.alt = b[2];
+    });
     document.getElementById('s1').src = 'press/img/site-ko-1.jpg';
     document.getElementById('s2').src = 'press/img/site-ko-2.jpg';
   }

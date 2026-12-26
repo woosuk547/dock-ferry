@@ -7,7 +7,7 @@
 <meta name="description" content="아이폰·안드로이드 무료 보트 잼 퍼즐 게임. 승객을 눌러 같은 색 배에 태우고, 대기석 5칸이 꽉 차지 않게 지켜 보세요. 오프라인에서도 돼요.">
 <meta property="og:title" content="도크 페리: 보트 잼 색깔 정렬 퍼즐">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:description" content="승객을 눌러 같은 색 배에 태우세요. 대기석은 5칸뿐이라 한 번 누를 때마다 작은 계획이 필요해요.">
+<meta property="og:description" content="승객을 눌러 같은 색 배에 태우세요. 대기석이 5칸뿐이라 누르기 전에 순서를 생각해야 해요.">
 <meta property="og:image" content="https://woosuk547.github.io/dock-ferry/press/img/feature-1024x500.jpg">
 <meta property="og:url" content="https://woosuk547.github.io/dock-ferry/ko/">
 <meta property="og:type" content="website">
@@ -69,6 +69,8 @@
   }
   /* 폰에선 QR이 쓸모없고, 내 기기 스토어 배지를 앞에 둔다 */
   .store.android .play { order: -1; }
+  /* 한국어 버튼이 넓어 폰에서 두 줄로 밀리지 않게(360 폭까지 한 줄) */
+  @media (max-width: 480px) { .store img { height: 46px; } }
 </style>
 </head>
 <body>
@@ -91,8 +93,8 @@
       </ul>
       <p class="free">아이폰·안드로이드 무료</p>
       <div class="store" id="store">
-        <a class="ios" href="https://apps.apple.com/app/apple-store/id6819957171?pt=129574356&ct=site_ko&mt=8"><img src="../press/img/app-store-badge.svg" alt="App Store에서 다운로드"></a>
-        <a class="play" href="https://play.google.com/store/apps/details?id=com.littletide.dockferry&utm_source=site&utm_campaign=landing_ko&referrer=utm_source%3Dsite%26utm_campaign%3Dlanding_ko"><img src="../press/img/google-play-badge.png" alt="Google Play에서 받기"></a>
+        <a class="ios" href="https://apps.apple.com/app/apple-store/id6819957171?pt=129574356&ct=site_ko&mt=8"><img src="../press/img/app-store-badge-ko.svg" alt="App Store에서 다운로드"></a>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.littletide.dockferry&utm_source=site&utm_campaign=landing_ko&referrer=utm_source%3Dsite%26utm_campaign%3Dlanding_ko"><img src="../press/img/google-play-badge-ko.png" alt="Google Play에서 다운로드"></a>
       </div>
       <a class="web" href="../play/">또는 브라우저에서 바로 해 보기 →</a>
       <div class="qr">
