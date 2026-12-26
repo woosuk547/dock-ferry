@@ -1,0 +1,1 @@
+import{n as e}from"./gimmick-book-DVtBf0TI.js";export{e as openGimmickBook};
