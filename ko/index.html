@@ -36,7 +36,8 @@
   .nb { white-space: nowrap; }
   .lead { font-size: 19px; margin: 0 0 18px; max-width: 34em; }
   .points { list-style: none; padding: 0; margin: 0 0 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; font-size: 15px; color: var(--sub); }
-  .points li::before { content: "\2713"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+  .points li { position: relative; padding-left: 22px; }
+  .points li::before { content: "\2713"; position: absolute; left: 0; color: var(--accent); font-weight: 700; }
   .free { font-weight: 600; margin: 0 0 10px; font-size: 15px; }
   /* 스토어 배지: 같은 높이(구글 지침 「애플 배지와 같거나 크게」), 둘레 여백은 높이의 1/4 이상 */
   .store { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
@@ -50,6 +51,7 @@
   .shots img + img { margin-top: 48px; }
   footer { max-width: 1040px; margin: 0 auto; padding: 22px 24px 32px; font-size: 13px; color: var(--sub); }
   footer p { margin: 4px 0; }
+  footer a { display: inline-block; padding: 12px 0; }
   .legal { font-size: 12px; }
   @media (max-width: 820px) {
     .hero { min-height: 0; }
@@ -80,11 +82,11 @@
           <p class="by">보트 잼 색깔 정렬 퍼즐 <span class=dot>·</span> <span class=nb>Little Tide Games</span></p>
         </div>
       </div>
-      <p class="lead">같은 색 배에 승객을 태우는 퍼즐이에요. 맨 위 대기석은 5칸뿐이라 한 번 누를 때마다 작은 계획이 필요해요.</p>
+      <p class="lead">같은 색 배에 승객을 태우는 퍼즐이에요. 대기석이 5칸뿐이라 누르기 전에 순서를 생각해야 해요.</p>
       <ul class="points">
         <li>잠깐 쉴 때 하기 좋은 짧은 판</li>
         <li>모든 판이 풀리는지 직접 검증했어요</li>
-        <li>색을 몰라도 모양 기호로 구분돼요</li>
+        <li>색마다 모양 기호가 달라 구분하기 쉬워요</li>
         <li>오프라인 가능 · 계정 없이 바로 시작</li>
       </ul>
       <p class="free">아이폰·안드로이드 무료</p>
