@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-itunes-app" content="app-id=6819957171">
+<meta name="description" content="아이폰·안드로이드 무료 보트 잼 퍼즐 게임. 승객을 눌러 같은 색 배에 태우고, 대기석 5칸이 꽉 차지 않게 지켜 보세요. 오프라인에서도 돼요.">
+<meta property="og:title" content="도크 페리: 보트 잼 색깔 정렬 퍼즐">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:description" content="승객을 눌러 같은 색 배에 태우세요. 대기석은 5칸뿐이라 한 번 누를 때마다 작은 계획이 필요해요.">
+<meta property="og:image" content="https://woosuk547.github.io/dock-ferry/press/img/feature-1024x500.jpg">
+<meta property="og:url" content="https://woosuk547.github.io/dock-ferry/ko/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<title>도크 페리: 보트 잼 색깔 정렬 퍼즐</title>
+<link rel="canonical" href="https://woosuk547.github.io/dock-ferry/ko/">
+<link rel="alternate" hreflang="en" href="https://woosuk547.github.io/dock-ferry/">
+<link rel="alternate" hreflang="ko" href="https://woosuk547.github.io/dock-ferry/ko/">
+<link rel="alternate" hreflang="x-default" href="https://woosuk547.github.io/dock-ferry/">
+<link rel="icon" href="../press/img/icon-1024.jpg">
+<style>
+  /* 한 화면 다운로드 랜딩 — 왼쪽 글·배지, 오른쪽 게임 화면 2장. PC는 QR로 폰에 넘김 */
+  :root { --ink:#1d1d1f; --sub:#4a5568; --bg:#fff; --sea:#e9f6f4; --accent:#086456; --line:#d9e2e8; }
+  @media (prefers-color-scheme: dark) { :root { --ink:#e8ebf0; --sub:#aab3c2; --bg:#14171c; --sea:#18252a; --accent:#4fc1b4; --line:#2c343e; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Apple SD Gothic Neo", sans-serif; color: var(--ink); background: var(--bg); line-height: 1.55; }
+  a { color: var(--accent); }
+  .hero { background: var(--sea); min-height: calc(100vh - 96px); display: flex; align-items: center; }
+  .hero .wrap { width: 100%; }
+  :lang(ko) body, html:lang(ko) { word-break: keep-all; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 48px 24px; display: grid; grid-template-columns: 1fr auto; gap: 48px; align-items: center; }
+  .brand { display: flex; align-items: center; gap: 16px; margin-bottom: 18px; }
+  .icon { width: 96px; height: 96px; border-radius: 22px; box-shadow: 0 6px 18px rgba(0,0,0,.16); }
+  h1 { font-size: 40px; line-height: 1.1; margin: 0; letter-spacing: -.01em; }
+  .by { margin: 4px 0 0; color: var(--sub); font-size: 15px; }
+  .nb { white-space: nowrap; }
+  .lead { font-size: 19px; margin: 0 0 18px; max-width: 34em; }
+  .points { list-style: none; padding: 0; margin: 0 0 26px; display: grid; grid-template-columns: 1fr 1fr; gap: 6px 20px; font-size: 15px; color: var(--sub); }
+  .points li::before { content: "\2713"; color: var(--accent); font-weight: 700; margin-right: 8px; }
+  .free { font-weight: 600; margin: 0 0 10px; font-size: 15px; }
+  /* 스토어 배지: 같은 높이(구글 지침 「애플 배지와 같거나 크게」), 둘레 여백은 높이의 1/4 이상 */
+  .store { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+  .store img { height: 52px; width: auto; display: block; }
+  .web { display: inline-block; margin-top: 14px; padding: 10px 0; min-height: 44px; font-size: 16px; font-weight: 600; text-decoration: none; }
+  .web:hover { text-decoration: underline; }
+  .qr { display: flex; align-items: center; gap: 14px; margin-top: 22px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 15px; color: var(--sub); }
+  .qr img { width: 96px; height: 96px; background: #fff; padding: 4px; border-radius: 8px; }
+  .shots { display: flex; gap: 16px; align-items: flex-start; }
+  .shots img { width: 220px; height: auto; border-radius: 26px; box-shadow: 0 12px 32px rgba(10,60,70,.22); display: block; }
+  .shots img + img { margin-top: 48px; }
+  footer { max-width: 1040px; margin: 0 auto; padding: 22px 24px 32px; font-size: 13px; color: var(--sub); }
+  footer p { margin: 4px 0; }
+  .legal { font-size: 12px; }
+  @media (max-width: 820px) {
+    .hero { min-height: 0; }
+    .wrap { grid-template-columns: 1fr; gap: 28px; padding: 28px 20px 32px; }
+    h1 { font-size: 32px; }
+    .dot { display: none; }
+    .nb { display: block; }
+    .icon { width: 80px; height: 80px; border-radius: 18px; }
+    .lead { font-size: 17px; }
+    .points { grid-template-columns: 1fr; }
+    .shots { justify-content: center; }
+    .shots img { width: calc(50% - 8px); max-width: 220px; border-radius: 20px; }
+    .shots img + img { margin-top: 28px; }
+    .qr { display: none; }
+  }
+  /* 폰에선 QR이 쓸모없고, 내 기기 스토어 배지를 앞에 둔다 */
+  .store.android .play { order: -1; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="brand">
+        <img class="icon" src="../press/img/icon-1024.jpg" alt="도크 페리 앱 아이콘" width="96" height="96">
+        <div>
+          <h1>도크 페리</h1>
+          <p class="by">보트 잼 색깔 정렬 퍼즐 <span class=dot>·</span> <span class=nb>Little Tide Games</span></p>
+        </div>
+      </div>
+      <p class="lead">같은 색 배에 승객을 태우는 퍼즐이에요. 맨 위 대기석은 5칸뿐이라 한 번 누를 때마다 작은 계획이 필요해요.</p>
+      <ul class="points">
+        <li>잠깐 쉴 때 하기 좋은 짧은 판</li>
+        <li>모든 판이 풀리는지 직접 검증했어요</li>
+        <li>색을 몰라도 모양 기호로 구분돼요</li>
+        <li>오프라인 가능 · 계정 없이 바로 시작</li>
+      </ul>
+      <p class="free">아이폰·안드로이드 무료</p>
+      <div class="store" id="store">
+        <a class="ios" href="https://apps.apple.com/app/apple-store/id6819957171?pt=129574356&ct=site_ko&mt=8"><img src="../press/img/app-store-badge.svg" alt="App Store에서 다운로드"></a>
+        <a class="play" href="https://play.google.com/store/apps/details?id=com.littletide.dockferry&utm_source=site&utm_campaign=landing_ko&referrer=utm_source%3Dsite%26utm_campaign%3Dlanding_ko"><img src="../press/img/google-play-badge.png" alt="Google Play에서 받기"></a>
+      </div>
+      <a class="web" href="../play/">또는 브라우저에서 바로 해 보기 →</a>
+      <div class="qr">
+        <img src="../press/img/site-qr.svg" alt="도크 페리를 폰으로 받는 QR 코드" width="96" height="96">
+        <span>폰 카메라로 찍으면 내 폰에 맞는 스토어가 열려요.</span>
+      </div>
+    </div>
+    <div class="shots">
+      <img id="s1" src="../press/img/site-ko-1.jpg" alt="게임 화면: 승객을 같은 색 배에 태우기" width="480" height="1043">
+      <img id="s2" src="../press/img/site-ko-2.jpg" alt="게임 화면: 대기석 한 칸이 남아 줄을 고르는 순간" width="480" height="1043">
+    </div>
+  </div>
+</header>
+<footer>
+  <p><a href="../press/">보도 자료</a> · <a href="../privacy-policy.html">개인정보 처리방침</a> · <a href="mailto:woosuk547@gmail.com">문의</a> · <a href="../?lang=en" lang="en" hreflang="en">English</a></p>
+  <p class="legal">App Store is a service mark of Apple Inc. Google Play and the Google Play logo are trademarks of Google LLC.</p>
+</footer>
+<script>
+(function () {
+  if (/android/i.test(navigator.userAgent || '')) document.getElementById('store').classList.add('android');
+})();
+</script>
+</body>
+</html>
