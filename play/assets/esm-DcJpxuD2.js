@@ -1,0 +1,2 @@
+const __vite__mapDeps=(i,m=__vite__mapDeps,d=(m.f||(m.f=["./web-CDCq_EuA.js","./dist-DCLT1PLW.js"])))=>i.map(i=>d[i]);
+import{o as e}from"./dist-DCLT1PLW.js";import{t}from"./preload-helper-D97eqSzU.js";var n=e(`InAppReview`,{web:()=>t(()=>import(`./web-CDCq_EuA.js`).then(e=>new e.InAppReviewWeb),__vite__mapDeps([0,1]),import.meta.url)});export{n as InAppReview};
