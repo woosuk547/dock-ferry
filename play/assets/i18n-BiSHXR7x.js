@@ -1,0 +1,1 @@
+export{t as SOURCE_MESSAGES,n as adoptSiteLocale,r as applyDocumentLanguage,i as chooseLang,a as colorLabel,o as festLabel,s as harborLabel,c as itemLabel,l as loadLang,u as num,d as skinLabel,f as stickerLabel,p as t,m as tintLabel,h as tn,g as uiLang}from"./i18n-BnROgRBp.js";

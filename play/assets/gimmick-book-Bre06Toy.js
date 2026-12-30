@@ -1,0 +1,1 @@
+export{n as openGimmickBook}from"./gimmick-book-DVJuMrCt.js";
